@@ -66,4 +66,5 @@ Contact
 If you have questions about this Privacy Policy or Big Baboon, you can contact us at:
 
 Developer: Loft Studios
+
 Contact: Enmet25@gmail.com
