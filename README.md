@@ -1,4 +1,4 @@
-Privacy Policy for Big Baboon
+Privacy Policy for Gilla Redux
 
 Last Updated: September 9, 2026
 
@@ -6,7 +6,7 @@ This Privacy Policy explains how Big Baboon (“the Game”) handles information
 
 Information We Collect
 
-Big Baboon may collect or process the following information:
+Gilla Redux may collect or process the following information:
 
 Meta/platform information needed to identify your account and provide multiplayer functionality.
 Player information associated with multiplayer services.
