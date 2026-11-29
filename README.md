@@ -2,7 +2,7 @@ Privacy Policy for Gilla Redux
 
 Last Updated: September 9, 2026
 
-This Privacy Policy explains how Big Baboon (“the Game”) handles information when you use the game on Meta Quest and other supported platforms.
+This Privacy Policy explains how Gilla Redux (“the Game”) handles information when you use the game on Meta Quest and other supported platforms.
 
 Information We Collect
 
