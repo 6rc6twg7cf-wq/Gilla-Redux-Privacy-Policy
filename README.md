@@ -18,13 +18,13 @@ We do not intentionally collect sensitive personal information that is not neces
 
 Multiplayer Services
 
-Big Baboon may use third-party services to provide multiplayer functionality, including Photon / Photon Voice and PlayFab.
+Gilla Redux may use third-party services to provide multiplayer functionality, including Photon / Photon Voice and PlayFab.
 
 These services may process information necessary to provide features such as multiplayer connections, player accounts, player data, voice communication, game statistics, and other online functionality.
 
 Voice Chat
 
-If voice chat is available in Big Baboon, the Game may request microphone permission.
+If voice chat is available in Gilla Redux, the Game may request microphone permission.
 
 Microphone access is used only to provide in-game voice communication between players. You can control microphone permissions through your device settings.
 
@@ -41,7 +41,7 @@ Improve the stability and functionality of the Game.
 Prevent abuse or cheating when necessary.
 Third-Party Services
 
-Big Baboon may use third-party services, including:
+Gilla Redux may use third-party services, including:
 
 Meta Horizon / Meta services
 Photon / Photon Voice
@@ -55,7 +55,7 @@ We take reasonable measures to protect information processed through the Game an
 
 Children's Privacy
 
-Big Baboon is not intended to knowingly collect personal information from children. If you believe that personal information has been collected from a child inappropriately, please contact us so that we can take appropriate action.
+Gilla Redux is not intended to knowingly collect personal information from children. If you believe that personal information has been collected from a child inappropriately, please contact us so that we can take appropriate action.
 
 Changes to This Privacy Policy
 
@@ -63,7 +63,7 @@ We may update this Privacy Policy from time to time. When changes are made, the 
 
 Contact
 
-If you have questions about this Privacy Policy or Big Baboon, you can contact us at:
+If you have questions about this Privacy Policy or Gilla Redux, you can contact us at:
 
 Developer: Loft Studios
 
