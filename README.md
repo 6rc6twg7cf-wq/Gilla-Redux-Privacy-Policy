@@ -46,7 +46,7 @@ We will review the request, verify account ownership where necessary, and delete
 
 There is no charge for requesting data deletion.
 
-Contact email: REPLACE WITH YOUR SUPPORT EMAIL
+Contact email: enmet25@gmail.com
 
 5. Children’s Privacy
 
@@ -56,6 +56,6 @@ Gilla Redux does not knowingly collect personal information beyond what is neces
 
 For privacy questions, data deletion requests, or other privacy concerns, contact:
 
-REPLACE WITH YOUR SUPPORT EMAIL
+enmet25@gmail.com
 
 Gilla Redux Development Team
