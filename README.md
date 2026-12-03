@@ -1,70 +1,61 @@
-Privacy Policy for Gilla Redux
+Gilla Redux Privacy Policy
 
-Last Updated: September 9, 2026
+1. Information We Collect
 
-This Privacy Policy explains how Gilla Redux (“the Game”) handles information when you use the game on Meta Quest and other supported platforms.
+Gilla Redux may access and process information provided by Meta Platforms when users play the game.
 
-Information We Collect
+This information may include:
 
-Gilla Redux may collect or process the following information:
+* Meta username or display name.
+* Meta profile picture.
+* Meta user identification information.
 
-Meta/platform information needed to identify your account and provide multiplayer functionality.
-Player information associated with multiplayer services.
-Device information, such as device type and basic technical information.
-Crash and error information used to identify and fix problems with the Game.
-Voice/audio data when you use the game's voice chat features. Voice chat is used to allow players to communicate with each other during multiplayer gameplay.
+Gilla Redux uses PlayFab services to support player accounts and game functionality. Information processed through these services may include PlayFab player IDs, account information, virtual currency, and in-game inventory information.
 
-We do not intentionally collect sensitive personal information that is not necessary for the Game's functionality.
+2. How We Use Your Information
 
-Multiplayer Services
+Information accessed through Meta Platform services is used for:
 
-Gilla Redux may use third-party services to provide multiplayer functionality, including Photon / Photon Voice and PlayFab.
+* Identifying players in multiplayer sessions.
+* Displaying player usernames.
+* Supporting multiplayer functionality.
+* Connecting players to their game accounts.
+* Providing in-game features.
 
-These services may process information necessary to provide features such as multiplayer connections, player accounts, player data, voice communication, game statistics, and other online functionality.
+Information processed through PlayFab is used to provide account functionality, save player progress, manage virtual items, and support game services.
 
-Voice Chat
+We do not sell users’ personal information.
 
-If voice chat is available in Gilla Redux, the Game may request microphone permission.
+3. Data Storage and Sharing
 
-Microphone access is used only to provide in-game voice communication between players. You can control microphone permissions through your device settings.
+Some game information may be processed or stored through third-party services used to operate Gilla Redux, including PlayFab.
 
-How We Use Information
+Information is used only for operating, maintaining, and supporting the game.
 
-Information may be used to:
+4. Requesting Data Deletion
 
-Provide and maintain multiplayer functionality.
-Provide voice chat.
-Maintain player accounts and game data.
-Save game-related information.
-Detect and fix crashes and technical problems.
-Improve the stability and functionality of the Game.
-Prevent abuse or cheating when necessary.
-Third-Party Services
+All Gilla Redux users, regardless of their country or location, have the right to request deletion of their personal information.
 
-Gilla Redux may use third-party services, including:
+To request deletion:
 
-Meta Horizon / Meta services
-Photon / Photon Voice
-PlayFab
+1. Contact us using the email address below.
+2. Include your Gilla Redux username or PlayFab ID if available.
+3. Clearly state that you want your personal data deleted.
 
-These services may process information according to their own privacy policies and terms.
+We will review the request, verify account ownership where necessary, and delete eligible personal information associated with the account without undue delay.
 
-Data Security
+There is no charge for requesting data deletion.
 
-We take reasonable measures to protect information processed through the Game and its third-party services. However, no electronic system or method of transmission can be guaranteed to be completely secure.
+Contact email: REPLACE WITH YOUR SUPPORT EMAIL
 
-Children's Privacy
+5. Children’s Privacy
 
-Gilla Redux is not intended to knowingly collect personal information from children. If you believe that personal information has been collected from a child inappropriately, please contact us so that we can take appropriate action.
+Gilla Redux does not knowingly collect personal information beyond what is necessary to operate its services.
 
-Changes to This Privacy Policy
+6. Contact Information
 
-We may update this Privacy Policy from time to time. When changes are made, the Last Updated date will be updated.
+For privacy questions, data deletion requests, or other privacy concerns, contact:
 
-Contact
+REPLACE WITH YOUR SUPPORT EMAIL
 
-If you have questions about this Privacy Policy or Gilla Redux, you can contact us at:
-
-Developer: Loft Studios
-
-Contact: Enmet25@gmail.com
+Gilla Redux Development Team
